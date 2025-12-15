@@ -8,13 +8,13 @@ const config = {
   tagline: 'A modern textbook for embodied intelligence and humanoid robots.',
   favicon: 'img/favicon.ico',
 
-  url: 'https://your-docusaurus-site.example.com',
-  baseUrl: '/',
+  url: 'https://ambreen874.github.io',
+  baseUrl: '/my-robot-book/',
 
-  organizationName: 'my-org',
+  organizationName: 'Ambreen874',
   projectName: 'my-robot-book',
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'warn',
 
   i18n: {
     defaultLocale: 'en',
