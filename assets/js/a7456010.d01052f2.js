@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkmy_robot_book=globalThis.webpackChunkmy_robot_book||[]).push([[235],{8552:o=>{o.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);
