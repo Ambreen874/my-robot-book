@@ -1,0 +1,46 @@
+<svg width="900" height="500" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Sensors -->
+  <rect x="50" y="150" width="160" height="80" fill="#e6f7ff" stroke="#0077cc" stroke-width="3" rx="10"></rect>
+  <text x="130" y="195" font-size="18" text-anchor="middle" fill="#003d66">Sensors</text>
+
+  <!-- Arrow -->
+  <line x1="210" y1="190" x2="260" y2="190" stroke="black" stroke-width="3" marker-end="url(#arrow)"></line>
+
+  <!-- Perception -->
+  <rect x="260" y="150" width="180" height="80" fill="#fff0e6" stroke="#cc6600" stroke-width="3" rx="10"></rect>
+  <text x="350" y="195" font-size="18" text-anchor="middle" fill="#994d00">Perception</text>
+
+  <!-- Arrow -->
+  <line x1="440" y1="190" x2="490" y2="190" stroke="black" stroke-width="3" marker-end="url(#arrow)"></line>
+
+  <!-- AI Model -->
+  <rect x="490" y="150" width="200" height="80" fill="#f0e6ff" stroke="#6633cc" stroke-width="3" rx="10"></rect>
+  <text x="590" y="185" font-size="18" text-anchor="middle" fill="#4b2399">AI Model</text>
+  <text x="590" y="205" font-size="13" text-anchor="middle" fill="#4b2399">(Decision Making)</text>
+
+  <!-- Arrow -->
+  <line x1="690" y1="190" x2="740" y2="190" stroke="black" stroke-width="3" marker-end="url(#arrow)"></line>
+
+  <!-- Robot Body -->
+  <rect x="740" y="120" width="140" height="140" fill="#e6ffe6" stroke="#00aa44" stroke-width="3" rx="10"></rect>
+  <text x="810" y="175" font-size="18" text-anchor="middle" fill="#006622">Robot Body</text>
+
+  <!-- Feedback Arrow -->
+  <line x1="740" y1="260" x2="590" y2="260" stroke="black" stroke-width="2" marker-end="url(#arrow)"></line>
+  <line x1="590" y1="260" x2="130" y2="260" stroke="black" stroke-width="2" marker-end="url(#arrow)"></line>
+  <text x="430" y="290" text-anchor="middle" font-size="15">Feedback Loop</text>
+
+  <!-- Arrow Marker -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="black"></polygon>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="450" y="50" text-anchor="middle" font-size="24" fill="#000">
+    AI Control Loop in Humanoid Robots
+  </text>
+
+</svg>

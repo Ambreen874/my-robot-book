@@ -1,0 +1,23 @@
+<svg width="800" height="220" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sensors -->
+  <rect x="40" y="60" width="160" height="60" rx="10" fill="#e6f2ff" stroke="#0066cc" stroke-width="2"></rect>
+  <text x="120" y="95" font-size="18" text-anchor="middle" fill="#003366">Sensors</text>
+
+  <!-- Arrow to AI -->
+  <line x1="200" y1="90" x2="280" y2="90" stroke="black" stroke-width="2"></line>
+  <polygon points="280,90 270,85 270,95" fill="black"></polygon>
+
+  <!-- AI / Controller -->
+  <rect x="280" y="40" width="240" height="100" rx="10" fill="#f0e6ff" stroke="#6633cc" stroke-width="2"></rect>
+  <text x="400" y="85" font-size="18" text-anchor="middle" fill="#4b2399">AI / Controller</text>
+
+  <!-- Arrow to Actuators -->
+  <line x1="520" y1="90" x2="600" y2="90" stroke="black" stroke-width="2"></line>
+  <polygon points="600,90 590,85 590,95" fill="black"></polygon>
+
+  <!-- Actuators -->
+  <rect x="600" y="60" width="160" height="60" rx="10" fill="#e6ffe6" stroke="#009933" stroke-width="2"></rect>
+  <text x="680" y="95" font-size="18" text-anchor="middle" fill="#006622">Actuators</text>
+
+  <text x="400" y="190" font-size="20" text-anchor="middle" fill="#000">Robot Control Loop: Sense → Think → Act</text>
+</svg>

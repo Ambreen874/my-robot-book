@@ -1,0 +1,25 @@
+<svg width="600" height="650" xmlns="http://www.w3.org/2000/svg">
+  <!-- Head -->
+  <circle cx="300" cy="80" r="40" fill="#e6f7ff" stroke="#006699" stroke-width="3"></circle>
+  <text x="300" y="85" text-anchor="middle" font-size="16" fill="#003d66">Head</text>
+
+  <!-- Torso -->
+  <rect x="240" y="140" width="120" height="160" fill="#fff0e6" stroke="#cc6600" stroke-width="3"></rect>
+  <text x="300" y="220" text-anchor="middle" font-size="16" fill="#994d00">Torso</text>
+
+  <!-- Arms -->
+  <rect x="160" y="150" width="60" height="140" fill="#e6ffe6" stroke="#00aa44" stroke-width="3"></rect>
+  <text x="190" y="230" text-anchor="middle" font-size="14" fill="#006622">Left Arm</text>
+
+  <rect x="380" y="150" width="60" height="140" fill="#e6ffe6" stroke="#00aa44" stroke-width="3"></rect>
+  <text x="410" y="230" text-anchor="middle" font-size="14" fill="#006622">Right Arm</text>
+
+  <!-- Legs -->
+  <rect x="250" y="320" width="40" height="210" fill="#f0e6ff" stroke="#6633cc" stroke-width="3"></rect>
+  <text x="270" y="420" text-anchor="middle" font-size="14" fill="#4b2399">Left Leg</text>
+
+  <rect x="310" y="320" width="40" height="210" fill="#f0e6ff" stroke="#6633cc" stroke-width="3"></rect>
+  <text x="330" y="420" text-anchor="middle" font-size="14" fill="#4b2399">Right Leg</text>
+
+  <text x="300" y="600" text-anchor="middle" font-size="20" fill="#000">Humanoid Robot Body Structure</text>
+</svg>
